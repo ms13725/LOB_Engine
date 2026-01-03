@@ -1,0 +1,28 @@
+# --- Build Artifacts (CMake) ---
+cmake-build-*/
+build/
+bin/
+lib/
+_deps/
+*.exe
+*.o
+*.a
+*.dylib
+*.so
+
+# --- IDE Settings (User Specific) ---
+.idea/
+.vscode/
+*.user
+*.swp
+.DS_Store
+
+# --- Generated Data ---
+# Ignore the big CSV files, but keep the 'data' folder structure
+data/*.csv
+data/*.png
+!data/.gitkeep
+
+# --- Python ---
+__pycache__/
+*.pyc
